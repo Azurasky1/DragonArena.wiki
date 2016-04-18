@@ -5,7 +5,7 @@ The idea for this game was conceived after I decided I wanted to start my own 2d
 <h2> Name: Dragon Arena </h2>
 <h3> Game summary: </h3> 2d browser game where all users have a sprite they control with their arrow keys. Every lobby has a dragon that moves around the map and shoots projectiles. Players have the choice between fighting the dragon or fighting each other. Contributing to slaying a dragon or slaying another player awards that player points. These points can then be spent at the store, for stronger gear, weapons, and items. The game awards continued play.
 
-Features:
+<h3> Features: </h3>
 Important features will be marked with an asterisk, and should be tackled before other features*
 - Player movement using arrow keys*
 - Class system (Archer, Wizard, Swordsman, Medic)
@@ -18,7 +18,7 @@ Important features will be marked with an asterisk, and should be tackled before
 - Collision detection, to help award points and change health values*
 - Health bars above every player and the dragon also
 
-Mission: Get a functional game within one month. One month from the time of this wiki post is May 17, 2016.
+<h3> Mission: </h3> Get a functional game within one month. One month from the time of this wiki post is May 17, 2016.
 
 Current features that are being developed:
 - Player movement using arrow keys
